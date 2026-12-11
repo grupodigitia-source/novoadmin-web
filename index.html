@@ -103,6 +103,7 @@
   .btn-main:hover { background: var(--terra-deep); }
   .btn-outline { background: rgba(255,255,255,0.7); color: var(--text); border-color: rgba(0,0,0,0.12); }
   .btn-outline:hover { border-color: var(--text); }
+  .btn.soon, .btn.soon:hover { background: transparent; box-shadow: none; border: 1px dashed rgba(0,0,0,0.16); color: var(--text-off); cursor: default; transform: none; }
   .btn-sm { min-height: 40px; padding: 0 16px; font-size: 14px; }
 
   /* 1. Nav */
@@ -564,14 +565,14 @@
           <h1>La inteligencia artificial que <em>vive dentro de tu negocio</em></h1>
           <p class="sub">Novo AI conoce tus ventas, tus gastos y tu operación. Pregúntale lo que sea y te responde con los datos reales de tu negocio.</p>
         <div class="hero-cta">
-          <a class="btn btn-main" href="https://apps.apple.com/mx/app/novo-admin/id6744252774" target="_blank" rel="noopener">
+          <a class="btn btn-main" href="https://apps.apple.com/app/id6783137950" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             Descargar en iOS
           </a>
-          <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=mx.novoadmin.app" target="_blank" rel="noopener">
+          <span class="btn btn-outline soon" aria-disabled="true">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.87l14.5-8.5a1 1 0 0 0 0-1.740L6.5 2.630A1 1 0 0 0 5 3.5z"/></svg>
-            Ver en Google Play
-          </a>
+            Google Play · Próximamente
+          </span>
         </div>
         </div>
         <div class="hero-logo" id="heroLogo">
@@ -932,14 +933,14 @@
         <h2>Disponible en tus plataformas</h2>
       </div>
       <div class="stores">
-        <a class="store glass" data-reveal="pop" style="--d:0s" href="https://apps.apple.com/mx/app/novo-admin/id6744252774" target="_blank" rel="noopener">
+        <a class="store glass" data-reveal="pop" style="--d:0s" href="https://apps.apple.com/app/id6783137950" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           <span><small>iPhone y iPad</small><b>App Store</b></span>
         </a>
-        <a class="store glass" data-reveal="pop" style="--d:0.1s" href="https://play.google.com/store/apps/details?id=mx.novoadmin.app" target="_blank" rel="noopener">
+        <div class="store glass soon" data-reveal="pop" style="--d:0.1s" aria-disabled="true">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.87l14.5-8.5a1 1 0 0 0 0-1.740L6.5 2.630A1 1 0 0 0 5 3.5z"/></svg>
-          <span><small>Android</small><b>Google Play</b></span>
-        </a>
+          <span><small>Próximamente</small><b>Google Play</b></span>
+        </div>
         <div class="store glass soon" data-reveal="pop" style="--d:0.2s" aria-disabled="true">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8.500v8.500H3zM12.500 3H21v8.500h-8.500zM3 12.500h8.500V21H3zM12.500 12.500H21V21h-8.500z"/></svg>
           <span><small>Próximamente</small><b>Microsoft Store</b></span>
